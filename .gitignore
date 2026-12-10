@@ -1,0 +1,10 @@
+# Ignore environment variables and API keys
+.env
+
+# Ignore local SQLite database
+*.db
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+.DS_Store
