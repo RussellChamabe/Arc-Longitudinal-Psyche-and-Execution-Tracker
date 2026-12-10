@@ -77,8 +77,7 @@ for idx, e in enumerate(reversed(entries)):
     with st.expander(f"Entry #{entry_num} ({e['timestamp']}) — {a['coping_mechanism']}", expanded=(idx == 0)):
         st.write(f"**Summary:** {a['arc_stage_summary']}")
         c1, c2, c3 = st.columns(3)
-        c1.info(f"**Thinking:**\n{a['cognitive_framing']}")
-        c2.warning(f"**Processing:**\n{a['coping_mechanism']}")
-        c3.success(f"**Execution:**
-{a['execution_pattern']}")
+        c1.info("**Thinking:**\n" + a["cognitive_framing"])
+        c2.warning("**Processing:**\n" + a["coping_mechanism"])
+        c3.success("**Execution:**\n" + a["execution_pattern"])
         st.caption(f"Original text: {e['raw_text']}")
